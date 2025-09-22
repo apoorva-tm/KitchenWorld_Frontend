@@ -1,0 +1,46 @@
+<div 
+  class="d-flex align-items-center justify-content-center vh-100 bg-image" 
+>
+  <div class="card p-4 shadow-lg" style="max-width: 400px; width: 100%; background-color: rgba(255,255,255,0.9);">
+    <h2 class="text-center text-warning mb-4">Login</h2>
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+     
+
+      <!-- Email -->
+      <div class="mb-3">
+        <input 
+         formControlName="email"
+          type="email" 
+          name="email"
+          class="form-control" 
+          placeholder="Email" 
+          required
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="mb-4">
+        <input 
+         formControlName="password"
+          type="password" 
+          name="password"
+          class="form-control" 
+          placeholder="Password" 
+          required
+        />
+      </div>
+      <p>Don't have an account <a href="register">Register</a></p>
+
+      <!-- Submit Button -->
+       <div class="d-flex justify-content-center">
+<button 
+        type="submit" 
+        class="btn btn-warning w-40 align-items-center"
+      >
+        SignIn
+      </button>
+       </div>
+      
+    </form>
+  </div>
+</div>

@@ -1,0 +1,51 @@
+<app-header></app-header>
+
+<div class=" bg-warning rounded  p-5  ">
+    <div class="row ">
+        <div class="col-6">
+            <h2 class="m-3">
+                “Recipes that inspire every day.”
+From quick bites to family feasts, we've got you covered.
+            </h2>
+            <p>Discover 100+ recipes in your hand with the best recipe. help you to find the easiest way to cook</p>
+<button class="btn btn-outline-dark">Explore Our Recipes</button>
+        </div>
+        <div class="col-6">
+            <img src="https://i.pinimg.com/originals/ea/dd/84/eadd8456eb51a67a586245f08a5d3825.gif" width="557px" height="450px" alt="">
+        </div>
+    </div>
+</div>
+<div class="container">
+    <h1>Popular Recipe of the week</h1>
+    <div class="row d-flex justify-content-between">
+        <div class="col">
+            <p>Our Most Popular Recipe of the Week</p>
+        </div>
+        <div class="col">
+            <button class="btn btn-outline-warning" routerLink="/All-Recipes" style="float:right;" >Explore our recipe</button>
+        </div>
+        <div class="row">
+            <div class="col-3">
+                <div class="card shadow p-3">
+                    <img src="https://i.pinimg.com/736x/49/e5/80/49e5800ada1c3a59021e2c84bf91c457.jpg" width="100%" alt="">
+                    <h6 class="text-center">Title</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <h2  class="text-center mb-4">Client Testimonials</h2>
+    <marquee behavior="" direction="left" scrollamount="6">
+        <div class="row">
+            <div class="col-3" *ngFor="let review of reviews">
+                <div class="card shadow p-3 text-wrap mb-3">
+                    <!-- <img src="https://i.pinimg.com/736x/49/e5/80/49e5800ada1c3a59021e2c84bf91c457.jpg" width="100%" alt=""> -->
+                    <h6 class="text-center mt-2">{{ review.name }}</h6>
+                    <p><strong>Review:</strong>{{ review.message }} </p>
+                </div>
+            </div>
+        </div>
+    </marquee>
+</div>
+<app-footer></app-footer>

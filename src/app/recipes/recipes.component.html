@@ -1,0 +1,63 @@
+<app-header></app-header>
+<div class="container">
+    <div class="row p-5">
+        <div class="col">
+            <h6>Filter</h6>
+
+            <div class="button d-flex flex-column justify-content-between align-items-start">
+                <button class="btn">All</button>
+                <button class="btn dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#collapseExample"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    Cuisine Type
+                </button>
+                <div class="collapse" id="collapseExample">
+                    <div class="card-body p-3">
+                        Some placeholder content for the collapse component. This panel is
+                        hidden by default but revealed when the user activates the relevant
+                        trigger.
+                    </div>
+                </div>
+                 <button class="btn dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#collapseExample1"
+                    aria-expanded="false" aria-controls="collapseExample1">
+                    Meal Type
+                </button>
+                <div class="collapse" id="collapseExample1">
+                    <div class=" card-body p-3">
+                        Some placeholder content for the collapse component. This panel is
+                        hidden by default but revealed when the user activates the relevant
+                        trigger.
+                    </div>
+                </div>
+                <!-- <button class="btn"></button> -->
+            </div>
+        </div>
+        <div class="col">
+            <h3 class="text-warning">All Recipes</h3>
+            <div class="row ">
+       <div class="container mt-4">
+  <div class="row">
+    @for (item of allRecipes; track $index) {
+      <div class="col-12 col-lg-10 mb-4">
+        <div class="card shadow  p-3 h-100"  (click)="viewRecipe (item._id)">
+          <img
+            [src]="item.image"
+            class="card-img-top"
+            alt="Recipe"
+          />
+          <div class="card-body">
+            <h6 class="text-center">{{ item.name }}</h6>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div> 
+    </div>
+        </div>
+        <div class="col">
+            <input type="text" placeholder="Search Recipe" class="form-control" />
+        </div>
+    </div>
+</div>
+
+<app-footer></app-footer>
